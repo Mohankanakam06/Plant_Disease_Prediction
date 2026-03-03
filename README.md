@@ -17,7 +17,7 @@ Apple · Blueberry · Cherry · Corn · Grape · Orange · Peach · Pepper · Po
 ### 1. Download or Clone
 
 ```powershell
-git clone https://github.com/<your-username>/Plant_Disease_Prediction.git
+git clone https://github.com/Mohankanakam06/Plant_Disease_Prediction.git
 cd Plant_Disease_Prediction
 ```
 
@@ -49,7 +49,7 @@ Double-click `run_app.bat` to launch the app.
 ## Quick Start (macOS / Linux)
 
 ```bash
-git clone https://github.com/<your-username>/Plant_Disease_Prediction.git
+git clone https://github.com/Mohankanakam06/Plant_Disease_Prediction.git
 cd Plant_Disease_Prediction
 python3 -m venv .venv
 source .venv/bin/activate
